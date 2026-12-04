@@ -1,0 +1,15 @@
+# 构建产物
+build/
+bin/
+obj/
+dist/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# 系统
+Thumbs.db
+.DS_Store
