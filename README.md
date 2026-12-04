@@ -77,6 +77,11 @@ VerboseLog = true
 
 产物在 `build\MusicImportLimit.dll`。源码只有一个文件：`src\MusicImportLimit.cs`。
 
+## 下载
+
+从 [Releases](https://github.com/Aliya0017/MusicImportLimit/releases/latest) 下载
+`MusicImportLimit-1.0.0.zip`，解压后把 `BepInEx` 文件夹覆盖到游戏根目录。
+
 ## 测试素材
 
 `tools\gen-test-audio.ps1` 会用 ffmpeg 生成 120 个测试音频（含 m4a），方便验证超过 100 首是否真的能导入：
